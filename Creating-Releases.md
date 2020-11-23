@@ -15,11 +15,12 @@ There are three repositories at present for Acquia CMS.
 
 ## Cutting and Deploying Releases
 
-* A technical lead will create a release branch off of develop, and cut a tag against HEAD on that branch and push it to the main repo.
-* The technical lead will then deploy the new tag to the Stage environment in our ACE and ACSF integration environments, where UAT will take place.
+* A release engineer will create a release branch off of develop, and cut a tag against HEAD on that branch and push it to the main repo.
+* The RE will then deploy the new tag to the Stage environment in our ACE and ACSF integration environments, where UAT will take place.
 * Once UAT is completed, a PR will be issued to merge the release branch (and its' tag) into the 'main' branch. HEAD on 'main' should always represent the most recent `known deployable` state at any given point in time.
 * This merge PR will generate a similar tagged release build in the 'acquia/sf-acms' repository.
-* The technical lead will then deploy the tagged release to Production in both our ACE and ACSF integration environments.
+* The RE will then deploy the tagged release to Production in both our ACE and ACSF integration environments.
+* The RE will create Github releases on the [main repo](https://github.com/acquia/acquia_cms/releases) and [ACSF repo](https://github.com/acquia/sf-acms/releases).
 * Product and the technical lead will work together to create release communications (process TBD)
 
 ## Updating customer applications
