@@ -50,6 +50,7 @@ Refer to the example scenario explained above.
 ## Troubleshooting and release notes for update paths
 
 For any new code addition or removal in a ticket, there should be a corresponding db update hook, which will be used to test that feature on a separate branch and environment.
+We have put a condition, such that drush updb runs only on update path encironment.
 
 By running this hook update we will be able to detect any issues that may arise.
 
