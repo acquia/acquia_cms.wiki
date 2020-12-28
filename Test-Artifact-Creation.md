@@ -8,8 +8,9 @@ Check out acquia_cms on the latest tagged end of sprint release, for example 1.0
 This assumes you have [Drush launcher](https://github.com/drush-ops/drush-launcher) installed globally. Check this with `drush --version`.
 
 Make sure to first provide Site Studio API and organization keys:
-export SITESTUDIO_API_KEY=foo
-export SITESTUDIO_ORG_KEY=bar
+
+`export SITESTUDIO_API_KEY=foo`
+`export SITESTUDIO_ORG_KEY=bar`
 
 If installing using Acquia Cloud IDE:
 
