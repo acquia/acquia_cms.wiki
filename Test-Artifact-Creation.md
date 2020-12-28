@@ -10,6 +10,7 @@ This assumes you have [Drush launcher](https://github.com/drush-ops/drush-launch
 Make sure to first provide Site Studio API and organization keys:
 
 `export SITESTUDIO_API_KEY=foo`
+
 `export SITESTUDIO_ORG_KEY=bar`
 
 If installing using Acquia Cloud IDE:
