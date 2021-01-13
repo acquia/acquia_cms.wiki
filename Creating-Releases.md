@@ -39,6 +39,11 @@ There are two integration applications for ACMS in Acquia Cloud, each with their
 * The RE will create Github releases on the [main repo](https://github.com/acquia/acquia_cms/releases) and [ACSF repo](https://github.com/acquia/sf-acms/releases).
 * Product and the technical lead will work together to create release communications to be distributed within Acquia (process TBD).
 
+## Miscellaneous Release Activities
+
+* Ask the product owner to have a release version created in JIRA, and tag all tickets with the release version.
+* Update the release versions list on the [project home page in Confluence](https://confluence.acquia.com/display/ACMS/Acquia+CMS).
+
 ## Updating customer applications
 
 * `acquia/acquia-cms-project` is the repository customers should use for their applications. The composer.json for that project will pull in any tagged releases with a simple `composer update`. Similarly, the composer.json for SF-ACMS will pull in releases from ACMS.
