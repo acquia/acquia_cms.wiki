@@ -6,18 +6,19 @@ There are three repositories at present for Acquia CMS.
 * [acquia/acquia-cms-project](https://github.com/acquia/acquia-cms-project) - the public facing repository (eventually), from which customers will run `composer create-project` and our UIs will pull deploy artifacts.
 * [acquia/sf-acms](https://github.com/acquia/sf-acms) - a Site Factory specific repository that builds and stores its' own version of ACMS releases, customized to run inside ACSF.
 
-## Integration Environments:
+## Integration Applications and Environments:
 
 There are two integration applications for ACMS in Acquia Cloud, each with their own environments:
 
 * [One for ACE](https://cloud.acquia.com/a/applications/f63c4427-2738-4e14-a756-5f7b80b74062)
-** [Dev](orionacmsdev.prod.acquia-sites.com)
-** [Test](orionacmsstage.prod.acquia-sites.com)
-** [Prod](orionacms.prod.acquia-sites.com)
+  * [Dev](orionacmsdev.prod.acquia-sites.com)
+  * [Test](orionacmsstage.prod.acquia-sites.com)
+  * [Prod](orionacms.prod.acquia-sites.com)
+
 * [One for ACSF](https://cloud.acquia.com/a/applications/cb29948e-7604-47d2-a2fe-5268010a4d62)
-** [Dev](https://www.dev-acmsbeta.acsitefactory.com/)
-** [Test](https://www.test-acmsbeta.acsitefactory.com/)
-** [Prod](https://www.acmsbeta.acsitefactory.com/)
+  * [Dev](https://www.dev-acmsbeta.acsitefactory.com/)
+  * [Test](https://www.test-acmsbeta.acsitefactory.com/)
+  * [Prod](https://www.acmsbeta.acsitefactory.com/)
 
 ## Development and CI Workflow
 
