@@ -6,26 +6,41 @@ There are three repositories at present for Acquia CMS.
 * [acquia/acquia-cms-project](https://github.com/acquia/acquia-cms-project) - the public facing repository (eventually), from which customers will run `composer create-project` and our UIs will pull deploy artifacts.
 * [acquia/sf-acms](https://github.com/acquia/sf-acms) - a Site Factory specific repository that builds and stores its' own version of ACMS releases, customized to run inside ACSF.
 
+## Integration Environments:
+
+There are two integration applications for ACMS in Acquia Cloud, each with their own environments:
+
+* [One for ACE](https://cloud.acquia.com/a/applications/f63c4427-2738-4e14-a756-5f7b80b74062)
+** [Dev](orionacmsdev.prod.acquia-sites.com)
+** [Test](orionacmsstage.prod.acquia-sites.com)
+** [Prod](orionacms.prod.acquia-sites.com)
+* [One for ACSF](https://cloud.acquia.com/a/applications/cb29948e-7604-47d2-a2fe-5268010a4d62)
+** [Dev](https://www.dev-acmsbeta.acsitefactory.com/)
+** [Test](https://www.test-acmsbeta.acsitefactory.com/)
+** [Prod](https://www.acmsbeta.acsitefactory.com/)
+
 ## Development and CI Workflow
 
-* Developers checkout a feature branch on their local machines, commit code
-* Developers push the feature branch to the repository, open a PR against the 'develop' branch.
-* Tests run, and if passing and all peer-review feedback has been implemented, a technical lead will merge the PR.
-* This will deploy the merged commits to our ACE integration environment, and kick off a build to on acquia/sf-acms to deploy the commits to our ACSF integration environment.
+* Developers checkout a feature branch in a CloudIDE or their development machines, make code commits.
+* Developers push their feature branch and open a PR against the 'develop' branch.
+* Travis automated tests will run, and if they pass and all peer-review feedback has been implemented, a technical lead will merge the PR.
+* This will deploy the merged commits to our ACE integration environment.
+* Overnight builds on [acquia/sf-acms](https://github.com/acquia/sf-acms) to deploy the commits to our ACSF development environment.
 
 ## Cutting and Deploying Releases
 
-* A release engineer will create a release branch off of develop, and cut a tag against HEAD on that branch and push it to the main repo.
-* The RE will then deploy the new tag to the Stage environment in our ACE and ACSF integration environments, where UAT will take place.
-* Once UAT is completed, a PR will be issued to merge the release branch (and its' tag) into the 'main' branch. HEAD on 'main' should always represent the most recent `known deployable` state at any given point in time.
-* This merge PR will generate a similar tagged release build in the 'acquia/sf-acms' repository.
-* The RE will then deploy the tagged release to Production in both our ACE and ACSF integration environments.
+* A release engineer (RE) will create a tag on the final commit in the develop branch for the current release.
+* Optionally, they may open a release branch, and cherry pick commits into that branch if it's necessary to omit commits for work that is still in progress. They would then apply the release tag to HEAD of the release branch.
+* The RE will then deploy the new tag to the Stage environment in our ACE integration environments, where UAT will take start.
+* The RE should then create the release tag on the ACSF integration environment and deploy it to ACSF. UAT will complete there.
+* Once UAT is completed, a PR will be issued to merge the release commits (and its' tag) into the 'main' branch. HEAD on 'main' should always represent the most recent `known deployable` state at any given point in time.
+* The RE will then deploy the tagged release to Production in both our ACE and ACSF integration environments and confirm our testing sites continue to run as expected.
 * The RE will create Github releases on the [main repo](https://github.com/acquia/acquia_cms/releases) and [ACSF repo](https://github.com/acquia/sf-acms/releases).
-* Product and the technical lead will work together to create release communications (process TBD)
+* Product and the technical lead will work together to create release communications to be distributed within Acquia (process TBD).
 
 ## Updating customer applications
 
-* `acquia/acquia-cms-project` and  configures its composer.json file to pull in any tagged releases with a simple `composer update`.
+* `acquia/acquia-cms-project` is the repository customers should use for their applications. The composer.json for that project will pull in any tagged releases with a simple `composer update`. Similarly, the composer.json for SF-ACMS will pull in releases from ACMS.
 
 ## ACMS Release Naming conventions
 
