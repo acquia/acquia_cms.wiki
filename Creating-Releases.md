@@ -34,6 +34,7 @@ There are two integration applications for ACMS in Acquia Cloud, each with their
 * Optionally, they may open a release branch, and cherry pick commits into that branch if it's necessary to omit commits for work that is still in progress. They would then apply the release tag to HEAD of the release branch.
 * The RE will then deploy the new tag to the Stage environment in our ACE integration environments, where UAT will take start.
 * The RE should then create the release tag on the ACSF integration environment and deploy it to ACSF. UAT will complete there.
+* The RE should also create a branch for the release on acquia-cms-project.
 * Once UAT is completed, a PR will be issued to merge the release commits (and its' tag) into the 'main' branch. HEAD on 'main' should always represent the most recent `known deployable` state at any given point in time.
 * The RE will then deploy the tagged release to Production in both our ACE and ACSF integration environments and confirm our testing sites continue to run as expected.
 * The RE will create Github releases on the [main repo](https://github.com/acquia/acquia_cms/releases) and [ACSF repo](https://github.com/acquia/sf-acms/releases).
