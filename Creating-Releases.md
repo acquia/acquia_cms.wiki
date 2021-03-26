@@ -8,17 +8,10 @@ There are three repositories at present for Acquia CMS.
 
 ## Integration Applications and Environments:
 
-There are two integration applications for ACMS in Acquia Cloud, each with their own environments:
+There are two integration applications for ACMS in Acquia Cloud, each with their own environments (see Acquia internal docs for links):
 
-* [One for ACE](https://cloud.acquia.com/a/applications/f63c4427-2738-4e14-a756-5f7b80b74062)
-  * [Dev](orionacmsdev.prod.acquia-sites.com)
-  * [Test](orionacmsstage.prod.acquia-sites.com)
-  * [Prod](orionacms.prod.acquia-sites.com)
-
-* [One for ACSF](https://cloud.acquia.com/a/applications/cb29948e-7604-47d2-a2fe-5268010a4d62)
-  * [Dev](https://www.dev-acmsbeta.acsitefactory.com/)
-  * [Test](https://www.test-acmsbeta.acsitefactory.com/)
-  * [Prod](https://www.acmsbeta.acsitefactory.com/)
+* ACE
+* ACSF
 
 ## Development and CI Workflow
 
@@ -53,7 +46,7 @@ There are two integration applications for ACMS in Acquia Cloud, each with their
 ## Miscellaneous Release Activities
 
 * Ask the product owner to have a release version created in JIRA, and tag all tickets with the release version.
-* Update the release versions list on the [project home page in Confluence](https://confluence.acquia.com/display/ACMS/Acquia+CMS).
+* Update the release versions list on the project home page in Acquia's internal docs.
 
 ## Updating customer applications
 
