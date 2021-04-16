@@ -14,6 +14,7 @@ Make sure to first provide Site Studio API and organization keys:
 `export SITESTUDIO_ORG_KEY=bar`
 
 If installing using Acquia Cloud IDE:
+[ NOTE: The test artifact creation is failing when created using Cloud IDE, ex. this PR : https://github.com/acquia/acquia_cms/pull/769, the test artifact created using local environment passed without any failures ]. 
 
 `drush site:install acquia_cms --yes --account-pass admin`
 
@@ -29,7 +30,7 @@ After successful installation, create your artifacts.
 
 `tar -zcvf tests/acms-files.tar.gz docroot/sites/default/files`
 
-### Repeat for Starter and PubSec Modules
+### Repeat for Starter Modules
 
 Run the following to enable Starter:
 
@@ -45,30 +46,16 @@ Run the following to enable Starter:
 
 `tar -zcvf tests/acms-files-starter.tar.gz docroot/sites/default/files`
 
-Run the following to disable Starter, delete Starter nodes, and enable PubSec:
-
-`drush pmu acquia_cms_starter -y`
-
-`drush entity:delete node`
-
-`drush en acquia_cms_demo_pubsec -y`
-
-**Create PubSec artifacts**
-
-`mysqldump -u [user]  -p drupal | gzip -c > tests/acms-pubsec.sql.gz`
-
-`tar -zcvf tests/acms-files-pubsec.tar.gz docroot/sites/default/files`
-
 ## Commit the new artifacts
 
 Switch to a new branch
 
 for example,
 
-`git checkout -b "update-artifacts-[tag name]"`
+`git checkout -b "update-artifacts-[tag name]"` || `git checkout -b ACMS-<ticketno>`
 
 `git add .`
 
-`git commit -m "Updating test artifacts for [tag name, eg. 1.0.0-beta5]."`
+`git commit -m "ACMS-<TicketNo>: Updating test artifacts for [tag name, eg. 1.0.0-beta5]."`
 
 push your changes to remote and open a pull request.
