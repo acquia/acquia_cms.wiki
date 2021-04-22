@@ -1,8 +1,8 @@
-Check out acquia_cms on the latest tagged end of sprint release, for example 1.0.0-beta5, and run composer update.
+Check out acquia_cms on the latest tagged end of sprint release or create a new branch from latest `develop` branch, for example 1.0.0-beta5, and run composer install.
 
-`git checkout 1.0.0-beta5`
+`git checkout 1.0.0-beta5` || from `develop` branch `git checkout -b <ticket-no>
 
-`composer update`
+`composer install`
 
 ## Install Acquia CMS
 This assumes you have [Drush launcher](https://github.com/drush-ops/drush-launcher) installed globally. Check this with `drush --version`.
