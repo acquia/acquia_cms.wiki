@@ -1,6 +1,6 @@
 Check out acquia_cms on the latest tagged end of sprint release or create a new branch from latest `develop` branch, for example 1.0.0-beta5, and run composer install.
 
-`git checkout 1.0.0-beta5` || from `develop` branch `git checkout -b <ticket-no>
+`git checkout 1.0.0-beta5` || from `develop` branch `git checkout -b <ticket-no>`
 
 `composer install`
 
