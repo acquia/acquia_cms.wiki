@@ -1,3 +1,8 @@
+## 1.2
+* Updated acquia/cohesion to 6.5.
+* Security updated Drupal core to 9.1.7.
+* Bug fixes and styling improvements.
+
 ## 1.2-rc1
 * Updated acquia/cohesion to 6.5.
 * Security updated Drupal core to 9.1.7.
