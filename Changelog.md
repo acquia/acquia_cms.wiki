@@ -1,3 +1,7 @@
+## 1.2.2
+* Updated Facets to the latest secure release.
+* Updated Acquia Site Studio to 6.5.1.
+
 ## 1.2.1
 * Added Acquia Content Hub.
 * Update Drupal Core to 9.1.8.
