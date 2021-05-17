@@ -4,7 +4,7 @@
 
 ## 1.2.1
 * Added Acquia Content Hub.
-* Update Drupal Core to 9.1.8.
+* Updated Drupal Core to 9.1.8.
 
 ## 1.2
 * Updated acquia/cohesion to 6.5.
