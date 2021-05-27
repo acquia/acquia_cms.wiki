@@ -1,4 +1,4 @@
-##1.2.3
+## 1.2.3
 * Security updated Drupal core to 9.1.9.
 
 ## 1.2.2
