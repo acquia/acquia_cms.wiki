@@ -1,3 +1,11 @@
+## 1.2.4
+* Bug fixes.
+* Improved video previews in CKEditor.
+* New Wizard UI for setting up Acquia CMS.
+* Fixed Image style display bugs.
+* Drush command improvements.
+* Improved install times.
+
 ## 1.2.3
 * Security updated Drupal core to 9.1.9.
 
