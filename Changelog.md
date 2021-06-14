@@ -1,4 +1,5 @@
 ## 1.2.4
+* Updated Acquia Search to 3.0.3.
 * Bug fixes.
 * Improved video previews in CKEditor.
 * New Wizard UI for setting up Acquia CMS.
