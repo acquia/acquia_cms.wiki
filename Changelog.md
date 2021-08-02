@@ -1,3 +1,9 @@
+## 1.2.5
+* Security updated to Drupal 9.2.2
+* Update Site Studio to 6.6.0
+* Internal telemetry and test improvements.
+* Fixed Content Hub UI bug in Acquia CMS.
+
 ## 1.2.4
 * Updated Acquia Search to 3.0.3.
 * Bug fixes.
