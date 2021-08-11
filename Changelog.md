@@ -1,3 +1,9 @@
+## 1.2.6
+* Update Moderation Dashboard to 1.0.0-beta3.
+* Add support for PHP 8.
+* Internal testing changes.
+* Update included Starter Module video.
+
 ## 1.2.5
 * Security updated to Drupal 9.2.2
 * Update Site Studio to 6.6.0
