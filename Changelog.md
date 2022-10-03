@@ -1,3 +1,30 @@
+## 2.0.1
+
+- The project: `"ergebnis/composer-normalize"` has been moved to dev-dependencies.
+- The legacy Site Studio package management is no longer supported and all legacy site studio packages from acquia_cms modules has been updated according to new site studio package management.
+- The following acquia_cms modules has been updated:
+
+Module | Release 
+--- | --- 
+[acquia_cms_article](https://www.drupal.org/project/acquia_cms_article) | [1.4.0](https://www.drupal.org/project/acquia_cms_article/releases/1.4.0)
+[acquia_cms_audio](https://www.drupal.org/project/acquia_cms_audio) | [1.4.0](https://www.drupal.org/project/acquia_cms_audio/releases/1.4.0)
+[acquia_cms_common](https://www.drupal.org/project/acquia_cms_common) | [1.5.0](https://www.drupal.org/project/acquia_cms_common/releases/1.5.0)
+[acquia_cms_component](https://www.drupal.org/project/acquia_cms_component) | [1.3.3](https://www.drupal.org/project/acquia_cms_component/releases/1.3.3)
+[acquia_cms_document](https://www.drupal.org/project/acquia_cms_document) | [1.4.0](https://www.drupal.org/project/acquia_cms_document/releases/1.4.0)
+[acquia_cms_event](https://www.drupal.org/project/acquia_cms_event) | [1.4.0](https://www.drupal.org/project/acquia_cms_event/releases/1.4.0)
+[acquia_cms_image](https://www.drupal.org/project/acquia_cms_image) | [1.4.0](https://www.drupal.org/project/acquia_cms_image/releases/1.4.0)
+[acquia_cms_page](https://www.drupal.org/project/acquia_cms_page) | [1.4.0](https://www.drupal.org/project/acquia_cms_page/releases/1.4.0)
+[acquia_cms_person](https://www.drupal.org/project/acquia_cms_person) | [1.4.0](https://www.drupal.org/project/acquia_cms_person/releases/1.4.0)
+[acquia_cms_place](https://www.drupal.org/project/acquia_cms_place) | [1.4.0](https://www.drupal.org/project/acquia_cms_place/releases/1.4.0)
+[acquia_cms_search](https://www.drupal.org/project/acquia_cms_search) | [1.4.0](https://www.drupal.org/project/acquia_cms_search/releases/1.4.0)
+[acquia_cms_site_studio](https://www.drupal.org/project/acquia_cms_site_studio) | [1.4.0](https://www.drupal.org/project/acquia_cms_site_studio/releases/1.4.0)
+[acquia_cms_starter](https://www.drupal.org/project/acquia_cms_starter) | [1.3.3](https://www.drupal.org/project/acquia_cms_starter/releases/1.3.3)
+[acquia_cms_toolbar](https://www.drupal.org/project/acquia_cms_toolbar) | [1.4.0](https://www.drupal.org/project/acquia_cms_toolbar/releases/1.4.0)
+[acquia_cms_tour](https://www.drupal.org/project/acquia_cms_tour) | [2.1.0](https://www.drupal.org/project/acquia_cms_tour/releases/2.1.0)
+[acquia_cms_video](https://www.drupal.org/project/acquia_cms_video) | [1.4.0](https://www.drupal.org/project/acquia_cms_video/releases/1.4.0)
+[acquia_cms_headless](https://www.drupal.org/project/acquia_cms_headless) | [1.3.0-beta7](https://www.drupal.org/project/acquia_cms_headless/releases/1.3.0-beta7)
+
+
 ## 1.3.3
 * Fixed drush command bug.
 * Updated Search API module to v1.20.
