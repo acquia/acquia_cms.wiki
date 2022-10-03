@@ -1,9 +1,8 @@
 ## Repo Summary
 
-There are three repositories at present for Acquia CMS.
+There are two main repositories at present for Acquia CMS.
 
-* acquia/acquia_cms - this repository, from which development happens and all releases are started.
-* [acquia/acquia-cms-project](https://github.com/acquia/acquia-cms-project) - the public facing repository (eventually), from which customers will run `composer create-project` and our UIs will pull deploy artifacts.
+* [acquia/acquia_cms](https://github.com/acquia/acquia_cms) - this repository, from which development happens and all releases are started.
 * [acquia/sf-acms](https://github.com/acquia/sf-acms) - a Site Factory specific repository that builds and stores its' own version of ACMS releases, customized to run inside ACSF.
 
 ## Integration Applications and Environments:
@@ -13,7 +12,7 @@ There are two integration applications for ACMS in Acquia Cloud, each with their
 * ACE
 * ACSF
 
-## Development and CI Workflow
+## DevOps Workflow
 
 * Developers checkout a feature branch in a CloudIDE or their development machines, make code commits.
 * Developers push their feature branch and open a PR against the 'develop' branch.
@@ -33,7 +32,7 @@ There are two integration applications for ACMS in Acquia Cloud, each with their
 * Once UAT and production deploy tests are completed, and the release is certified, a PR will be issued to merge the release commits (and its' tag) into the 'main' branch. HEAD on 'main' should always represent the most recent `known deployable` state at any given point in time.
 * The RE should then create a branch for the release on acquia-cms-project.
 * The RE will create Github releases on the [main repo](https://github.com/acquia/acquia_cms/releases) and [ACSF repo](https://github.com/acquia/sf-acms/releases).
-* Product and the technical lead will work together to create release communications to be distributed within Acquia (process TBD).
+* Product and the technical lead will work together to create release communications to be distributed within Acquia.
 
 ## Hotfixes
 
@@ -50,7 +49,7 @@ There are two integration applications for ACMS in Acquia Cloud, each with their
 
 ## Updating customer applications
 
-* `acquia/acquia-cms-project` is the repository customers should use for their applications. The composer.json for that project will pull in any tagged releases with a simple `composer update`. Similarly, the composer.json for SF-ACMS will pull in releases from ACMS.
+* The composer.json for that project will pull in any tagged releases with a simple `composer update`.
 
 ## ACMS Release Naming conventions
 
